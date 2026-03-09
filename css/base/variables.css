@@ -5,11 +5,12 @@
     --color-accent: #E0E1DD;
 
     --color-background: #eff2f5;
-    --color-card: #f2f2f2;
+    --color-card: #f9f9f9;
 
     --color-text: #262626;
     --color-text-light: #d9d9d9;
     --color-text-muted: #737373;
+    --color-span: orangered;
 
     /* Fonts */
     --font-family-base: "Google Sans", sans-serif;
@@ -48,9 +49,9 @@
     --border-radius-lg: 1.5rem;
     --border-radius-full: 50%;
 
-    --shadow-sm: rgba(149, 157, 165, 0.2) 0px 8px 24px;;
+    --shadow-sm: rgba(0, 0, 0, 0.24) 0px 3px 8px;;
     --shadow-md: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;;
-    --shadow-lg: rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+    --shadow-lg: rgba(149, 157, 165, 0.2) 0px 8px 24px;;
 
     /* Transitions and animations */
     --transition-fast: all 0.1s ease;

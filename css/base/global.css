@@ -18,7 +18,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .testimonial {
     width: var(--container-width);
-    height: var(--container-height);
+    min-height: var(--container-height);
     padding: var(--spacing-lg);
 }
 
@@ -26,4 +26,10 @@ h1, h2, h3, h4, h5, h6 {
     text-align: center;
     color: var(--color-text);
     font-weight: var(--font-weight-bold);
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2xl);
 }
