@@ -1,0 +1,59 @@
+:root {
+    /* Colors */
+    --color-primary: #778DA9;
+    --color-secondary: #59708d;
+    --color-accent: #E0E1DD;
+
+    --color-background: #eff2f5;
+    --color-card: #f2f2f2;
+
+    --color-text: #262626;
+    --color-text-light: #d9d9d9;
+    --color-text-muted: #737373;
+
+    /* Fonts */
+    --font-family-base: "Google Sans", sans-serif;
+
+    --font-size-xs: 0.5rem;
+    --font-size-sm: 0.8rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-2xl: 2.5rem;
+    --font-size-3xl: 3;
+
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+
+    --line-height-base: 1.6;
+
+    /* Spacing */
+    --spacing-xs: 0.3rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.3rem;
+    --spacing-xl: 1.5rem;
+    --spacing-2xl: 2rem;
+
+    /* Layout */
+    --container-width: 100%;
+    --container-height: 100vh;
+    --container-max-width: 1200px;
+
+    /* Borders and shadows */
+    --border-radius-sm: 0.5rem;
+    --border-radius-md: 1rem;
+    --border-radius-lg: 1.5rem;
+    --border-radius-full: 50%;
+
+    --shadow-sm: rgba(149, 157, 165, 0.2) 0px 8px 24px;;
+    --shadow-md: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;;
+    --shadow-lg: rgba(0, 0, 0, 0.24) 0px 3px 8px;;
+
+    /* Transitions and animations */
+    --transition-fast: all 0.1s ease;
+    --transition-normal: all 0.2s ease;
+    --transition-slow: all 0.5s ease;
+}
