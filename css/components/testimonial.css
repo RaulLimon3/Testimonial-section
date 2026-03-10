@@ -64,3 +64,9 @@
 .user-data .username {
     color: var(--color-text-muted);
 }
+
+@media screen and (min-width: 1024px) {
+    .testimonial-text {
+        font-size: var(--font-size-lg);
+    }
+}

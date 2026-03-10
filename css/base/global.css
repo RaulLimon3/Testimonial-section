@@ -33,3 +33,26 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-columns: 1fr;
     gap: var(--spacing-2xl);
 }
+
+@media screen and (min-width: 768px) {
+    .testimonial-title {
+        font-size: var(--font-size-2xl);
+    }
+
+    .testimonial {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .testimonial-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .testimonial-cards {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: var(--container-max-width);
+    }
+}
